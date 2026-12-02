@@ -71,6 +71,63 @@
           "news_articles": 1
         }
       ]
+    },
+    "copa_auf_basquetbol_doble_ocasion": {
+      "label": "Copa AUF y básquetbol: doble mega-ocasión",
+      "aliases": [
+        "Copa AUF Uruguay final",
+        "básquetbol mundial Uruguay",
+        "Copa AUF Libertadores"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 3
+        }
+      ]
+    },
+    "agenda_festiva_diciembre": {
+      "label": "Agenda festiva de diciembre",
+      "aliases": [
+        "juntadas navideñas",
+        "asado fiestas",
+        "diciembre saturación social"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 6,
+          "x_engagement": 35,
+          "x_views": 5263,
+          "news_articles": 1
+        }
+      ]
+    },
+    "cautela_economica_bajo_crecimiento": {
+      "label": "Cautela económica y bajo crecimiento",
+      "aliases": [
+        "CERES Uruguay crecimiento",
+        "bajo crecimiento Uruguay",
+        "economía discrecional"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        }
+      ]
     }
   },
   "pillars": {
@@ -84,6 +141,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 0
         }
       ]
     },
@@ -97,6 +163,15 @@
           "x_engagement": 0,
           "x_views": 1273,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 6,
+          "x_engagement": 35,
+          "x_views": 5263,
+          "news_articles": 1
         }
       ]
     },
@@ -110,6 +185,15 @@
           "x_engagement": 368,
           "x_views": 10681,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     },
@@ -123,6 +207,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 0
         }
       ]
     },
@@ -136,6 +229,15 @@
           "x_engagement": 4,
           "x_views": 920,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 0
         }
       ]
     },
@@ -145,6 +247,15 @@
           "period_id": "2026-W48",
           "from_date": "2026-11-20",
           "to_date": "2026-11-26",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
@@ -162,6 +273,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W49",
+          "from_date": "2026-12-01",
+          "to_date": "2026-12-02",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     }
