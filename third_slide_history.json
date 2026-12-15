@@ -92,11 +92,15 @@
       ]
     },
     "agenda_festiva_diciembre": {
-      "label": "Agenda festiva de diciembre",
+      "label": "Agenda social y festiva de diciembre",
       "aliases": [
         "juntadas navideñas",
         "asado fiestas",
-        "diciembre saturación social"
+        "diciembre saturación social",
+        "Gran Hermano Uruguay final",
+        "GHU final",
+        "conciertos diciembre Uruguay",
+        "Gilberto Santa Rosa Uruguay"
       ],
       "series": [
         {
@@ -107,6 +111,15 @@
           "x_engagement": 35,
           "x_views": 5263,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 5,
+          "x_engagement": 2,
+          "x_views": 1200,
+          "news_articles": 2
         }
       ]
     },
@@ -125,6 +138,105 @@
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
+          "news_articles": 1
+        }
+      ]
+    },
+    "stella_artois_pure_gold_uy": {
+      "label": "Stella Artois Pure Gold (sin gluten) en Uruguay",
+      "aliases": [
+        "Pure Gold Uruguay",
+        "Stella Pure Gold",
+        "cerveza sin gluten Uruguay",
+        "Stella sin gluten FNC"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 1,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        }
+      ]
+    },
+    "aperitivos_premium_campari_aperol": {
+      "label": "Aperitivos premium Campari y Aperol",
+      "aliases": [
+        "Campari Uruguay",
+        "Aperol Uruguay",
+        "Carrau CIA bebidas",
+        "aperitivo verano Uruguay"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        }
+      ]
+    },
+    "brecha_precios_frontera": {
+      "label": "Brecha de precios en fronteras uruguayas",
+      "aliases": [
+        "diferencial precios Salto Concordia",
+        "precio frontera argentina",
+        "poder adquisitivo frontera",
+        "brecha precios frontera Brasil",
+        "precio frontera Brasil",
+        "Salto Concordia diferencial"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
+        }
+      ]
+    },
+    "semana_cerveza_cultura_uy": {
+      "label": "Semana de la Cerveza como evento cultural",
+      "aliases": [
+        "Semana de la Cerveza Uruguay",
+        "Pilsen Semana Cerveza"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 1,
+          "x_engagement": 1,
+          "x_views": 34,
+          "news_articles": 0
+        }
+      ]
+    },
+    "bigua_basket_bcla": {
+      "label": "Biguá en la Basketball Champions League Americas",
+      "aliases": [
+        "Biguá BCLA",
+        "Biguá básquetbol",
+        "básquetbol champions Uruguay"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
           "news_articles": 1
         }
       ]
@@ -150,6 +262,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 5,
+          "x_engagement": 28,
+          "x_views": 2793,
+          "news_articles": 0
         }
       ]
     },
@@ -172,6 +293,15 @@
           "x_engagement": 35,
           "x_views": 5263,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 1,
+          "x_engagement": 5,
+          "x_views": 327,
+          "news_articles": 0
         }
       ]
     },
@@ -190,6 +320,15 @@
           "period_id": "2026-W49",
           "from_date": "2026-12-01",
           "to_date": "2026-12-02",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
@@ -216,6 +355,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     },
@@ -237,6 +385,15 @@
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
+          "news_articles": 0
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 4,
+          "x_engagement": 4,
+          "x_views": 115,
           "news_articles": 0
         }
       ]
@@ -260,6 +417,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     },
@@ -282,6 +448,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W51",
+          "from_date": "2026-12-14",
+          "to_date": "2026-12-15",
+          "x_volume": 5,
+          "x_engagement": 2,
+          "x_views": 1200,
+          "news_articles": 2
         }
       ]
     }

@@ -2,38 +2,27 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v3_weekly",
   "period": {
-    "period_id": "2026-W49",
-    "from_date": "2026-12-01",
-    "to_date": "2026-12-02",
+    "period_id": "2026-W51",
+    "from_date": "2026-12-14",
+    "to_date": "2026-12-15",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "copa_auf_basquetbol_doble_ocasion",
-        "title": "Copa AUF y básquetbol: doble ocasión de orgullo",
-        "summary": "Uruguay concentra la final de Copa AUF con pase a Libertadores y el regreso del básquetbol clasificado al Mundial. Ambos generan previas, bares y consumo colectivo con alta carga emocional.",
-        "current_value": 3,
+        "topic_id": "stella_artois_pure_gold_uy",
+        "title": "Stella Artois Pure Gold: gluten-free en Uruguay",
+        "summary": "FNC lanzó Pure Gold en Uruguay: Stella Artois libre de gluten, 34 kcal/100 ml. La marca entra al territorio wellness, apuntando a consumidores que buscan opciones livianas o con restricciones dietéticas.",
+        "current_value": 1,
         "historical_value": null,
         "source_support": [
-          "news"
+          "x"
         ]
       },
       {
-        "topic_id": "agenda_festiva_diciembre",
-        "title": "Diciembre aprieta: salir con amigos no es fácil",
-        "summary": "El inicio de las fiestas satura la agenda y dificulta juntadas espontáneas, como muestra la conversación en X. El período navideño comprime los rituales sociales y presiona el consumo de ocasiones espontáneas.",
-        "current_value": 6,
-        "historical_value": null,
-        "source_support": [
-          "x",
-          "news"
-        ]
-      },
-      {
-        "topic_id": "cautela_economica_bajo_crecimiento",
-        "title": "CERES alerta: bajo crecimiento y presión económica",
-        "summary": "CERES advierte un ciclo de bajo crecimiento en Uruguay y propone ajustes en empleo público. La señal puede reducir el gasto discrecional y tensionar las ocasiones de consumo fuera del hogar.",
+        "topic_id": "aperitivos_premium_campari_aperol",
+        "title": "Campari y Aperol crecen 20% en el after uruguayo",
+        "summary": "Carrau & CIA cierra 2026 con ~20% de crecimiento en Campari y Aperol. Los aperitivos italianos conquistan el after-office y el aperitivo del verano, disputando a la cerveza sus ocasiones sociales más rentables.",
         "current_value": 1,
         "historical_value": null,
         "source_support": [
@@ -41,40 +30,51 @@
         ]
       }
     ],
-    "persistent": [],
+    "persistent": [
+      {
+        "topic_id": "agenda_festiva_diciembre",
+        "title": "Agenda social de diciembre sigue activa",
+        "summary": "El final de GHU y la venta de entradas de Gilberto Santa Rosa mantienen activa la agenda social de diciembre. La señal viene desde W49 con X activo (6 posts) y sigue vigente con eventos de alta convocatoria nacional.",
+        "current_value": 2,
+        "historical_value": 1,
+        "source_support": [
+          "news"
+        ]
+      }
+    ],
     "declining": []
   },
   "market_radar": {
     "brand": [
       {
-        "entity": "Categoría cerveza",
-        "headline": "Deporte local como territorio libre de marca",
-        "summary": "Uruguay vive una semana de alto orgullo deportivo: Copa AUF y básquetbol al Mundial. Sin evidencia de activación de marca en el período, el espacio para conectar con identidad local está abierto.",
+        "entity": "Stella Artois",
+        "headline": "Pure Gold sin gluten: nuevo territorio wellness",
+        "summary": "Stella Artois Pure Gold (sin gluten, 34 kcal/100 ml) llega a Uruguay vía FNC. La marca abre el territorio wellness en la categoría, apuntando a consumidores que buscan opciones livianas o tienen restricciones.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Fútbol uruguayo",
-        "headline": "Copa AUF final: mega-ocasión en el Centenario",
-        "summary": "La final Nacional vs Juventud el 5 de diciembre moviliza a las hinchadas y activa previas, bares y juntadas. La Copa Uruguay con pase a Libertadores genera el contexto ideal para la categoría cerveza.",
+        "entity": "Gran Hermano Uruguay",
+        "headline": "GHU final: mega-ocasión de consumo en el hogar",
+        "summary": "La primera final de Gran Hermano Uruguay reunió audiencias masivas. Las mega-ocasiones de TV reality activan el consumo in-home, abriendo la puerta para packs y promociones de categoría orientados al viewing en casa.",
         "asset_key": null
       },
       {
-        "entity": "Básquetbol Celeste",
-        "headline": "Mundial después de 41 años: orgullo nacional",
-        "summary": "La clasificación al Mundial de básquetbol y el festejo multitudinario en el aeropuerto instalan un nuevo territorio de orgullo uruguayo que la categoría cerveza puede acompañar con autenticidad.",
+        "entity": "Frontera Salto-Concordia",
+        "headline": "Salto-Concordia: precio sigue bajo tensión",
+        "summary": "El repunte del diferencial Salto-Concordia mantiene activa la presión de precio en el norte. El consumidor fronterizo sigue comparando con Argentina y condicionando su elección de marca y canal según el tipo de cambio.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Gran Hermano Uruguay",
-        "headline": "Reality captura las noches de diciembre",
-        "summary": "Con GH Uruguay avanzado en su primera edición en Canal 10, las eliminaciones semanales generan rituales de visión que compiten con las salidas a bares como ocasión de consumo de semana.",
+        "entity": "Campari / Aperol (Carrau & CIA)",
+        "headline": "Aperitivos premium: 20% de crecimiento en Uruguay",
+        "summary": "Campari y Aperol crecen ~20% en 2026 vía Carrau & CIA. Los aperitivos italianos ganan el aperitivo y el after del verano, disputando a la cerveza sus ocasiones sociales más rentables.",
         "asset_key": null
       }
     ],
-    "takeaway": "Copa AUF + básquetbol abren dos momentos de orgullo uruguayo para la categoría. Diciembre satura la agenda social y la competencia por las noches de semana se intensifica."
+    "takeaway": "Stella Pure Gold activa el wellness en la categoría; Campari y Aperol crecen 20%. Las mega-ocasiones de TV (GHU) y los conciertos son los territorios de activación del verano."
   }
 }
