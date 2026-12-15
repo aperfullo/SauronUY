@@ -1,46 +1,46 @@
 {
   "overview": {
     "portales": {
-      "summary": "El período estuvo marcado por dos eventos deportivos de alto impacto —la final de la Copa AUF Uruguay y la clasificación del básquetbol al Mundial— que concentraron la conversación social, junto a señales económicas de cautela y el fenómeno de Gran Hermano Uruguay como ocasión de socialización."
+      "summary": "El inicio de la temporada de verano uruguaya combina el final histórico de Gran Hermano Uruguay como gran ocasión social, el regreso de conciertos masivos en Antel Arena, la presión competitiva de aperitivos premium que cierran 2026 con 20% de crecimiento, una leve corrección en el diferencial de precios Salto-Concordia y la actuación de Biguá en la Basketball Champions League como motor deportivo regional."
     }
   },
   "pilares": {
-    "EVENTS": [
+    "AFFORDABILITY": [
       {
-        "titulo_corto": "Final Copa AUF: Nacional vs Juventud",
-        "resumen": "La final del 5 de diciembre en el Estadio Centenario es el evento deportivo de la semana. Entradas a la venta con precios accesibles, generando una ocasión masiva de consumo fuera del hogar y previa con cerveza.",
-        "medio": "El País / Ovación",
-        "url": "https://www.elpais.com.uy/ovacion/futbol/venta-de-entradas-para-nacional-vs-juventud-por-la-final-de-la-copa-uruguay-cuanto-cuestan-y-donde-comprarlas"
+        "titulo_corto": "Diferencial Salto-Concordia repunta",
+        "resumen": "El diferencial de precios entre Salto (Uruguay) y Concordia (Argentina) registró un leve repunte, señal de que la presión económica sigue empujando al consumidor fronterizo a comparar precios entre ambos países y condiciona el consumo discrecional en la región norte.",
+        "medio": "La Diaria",
+        "url": "https://ladiaria.com.uy/economia/articulo/2026/12/leve-repunte-del-diferencial-de-precios-entre-salto-y-concordia"
+      }
+    ],
+    "IMAGE": [
+      {
+        "titulo_corto": "Campari y Aperol crecen 20% en Uruguay",
+        "resumen": "Carrau & CIA cerró 2026 con crecimiento real por encima de la economía uruguaya, impulsado por Campari, Aperol y Tarapacá. Los aperitivos italianos ganan imagen premium y ocupan ocasiones de socialización que compiten directamente con la cerveza.",
+        "medio": "InfoNegocios",
+        "url": "https://infonegocios.biz/nota-principal/carrau-cia-cierra-un-ano-de-crecimiento-y-prepara-mas-innovacion-para-2027"
       }
     ],
     "SPORTS": [
       {
-        "titulo_corto": "Uruguay llega campeón: festejo en el aeropuerto",
-        "resumen": "El regreso de la Celeste de básquetbol tras clasificar al Mundial después de 41 años generó un festejo multitudinario en el aeropuerto, consolidando al básquetbol como nuevo territorio de orgullo y celebración colectiva.",
-        "medio": "El País / Ovación",
-        "url": "https://www.elpais.com.uy/ovacion/basquetbol/de-la-emocion-de-una-abuela-al-nino-que-madrugo-asi-fue-la-llegada-de-uruguay-tras-clasificar-al-mundial-de-basquetbol"
+        "titulo_corto": "Biguá pierde ante Gimnasia en la BCLA",
+        "resumen": "Biguá cayó 69-74 ante Gimnasia de Comodoro Rivadavia en el Estadio 8 de Junio de Paysandú por la Basketball Champions League Americas, generando una ocasión deportiva regional que moviliza audiencias y consumo en el interior del país.",
+        "medio": "Ovación / El País",
+        "url": "https://www.elpais.com.uy/ovacion/basquetbol/bigua-vs-gimnasia-de-comodoro-rivadavia-en-vivo-por-la-basketball-champions-league-americas-segundo-juego-del-pato"
+      }
+    ],
+    "EVENTS": [
+      {
+        "titulo_corto": "Gran Hermano Uruguay tiene su primer ganador",
+        "resumen": "Facundo Fernández se consagró primer ganador de Gran Hermano Uruguay en la final del 14 de diciembre en Canal 10. El evento generó una ocasión social masiva: familias y grupos reunidos viendo la final en vivo, con alto potencial de consumo de cerveza en el hogar.",
+        "medio": "El País TVShow",
+        "url": "https://www.elpais.com.uy/tvshow/tv-y-radio/gran-hermano-uruguay-tiene-a-su-primer-ganador-asi-fue-la-emocionante-definicion-del-reality-de-canal-10"
       },
       {
-        "titulo_corto": "Véscovi: 41 años y volver a unir a Uruguay",
-        "resumen": "Las declaraciones de Véscovi sobre la clasificación al Mundial de básquetbol refuerzan el logro colectivo como territorio de identidad nacional, donde la celebración y la cerveza tienen espacio natural.",
-        "medio": "El País / Ovación",
-        "url": "https://www.elpais.com.uy/ovacion/basquetbol/vescovi-sobre-la-clasificacion-al-mundial-tras-41-anos-de-la-clave-magica-del-grupo-al-volver-a-unir-a-uruguay"
-      }
-    ],
-    "AFFORDABILITY": [
-      {
-        "titulo_corto": "CERES: Uruguay en ciclo de bajo crecimiento",
-        "resumen": "El informe de CERES advierte sobre bajo crecimiento económico y propone ajustes en empleo público y productividad, señal de cautela en el ingreso disponible que impacta sobre el consumo discrecional.",
-        "medio": "Subrayado",
-        "url": "https://www.subrayado.com.uy/ceres-planteo-dos-caminos-salir-del-crecimiento-y-presento-estudio-la-ia-y-el-ahorro-fiscal-funcionarios-n1024989"
-      }
-    ],
-    "SOCIALIZING": [
-      {
-        "titulo_corto": "Gran Hermano Uruguay: Gustavo eliminado",
-        "resumen": "Con la primera edición de Gran Hermano Uruguay en su recta final en Canal 10, las eliminaciones semanales generan conversación social y rituales de visión compartida, ocasiones de consumo de cerveza en casa y en bares.",
-        "medio": "Subrayado",
-        "url": "https://www.subrayado.com.uy/gustavo-fue-eliminado-gran-hermano-uruguay-pense-que-me-iba-ir-el-ultimo-dia-esa-es-la-verdad-n1024895"
+        "titulo_corto": "Gilberto Santa Rosa vuelve a Antel Arena",
+        "resumen": "El salsero venezolano regresa a Uruguay el 11 de agosto de 2027 en Antel Arena. Con entradas a la venta desde el 17 de diciembre, la noticia activa la planificación de salidas y el consumo anticipado alrededor de un evento de música en vivo de alta convocatoria.",
+        "medio": "El País TVShow",
+        "url": "https://www.elpais.com.uy/tvshow/musica/gilberto-santa-rosa-vuelve-a-uruguay-con-su-nueva-gira-fecha-lugar-precios-y-como-comprar-las-entradas"
       }
     ]
   }
