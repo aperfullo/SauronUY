@@ -100,7 +100,11 @@
         "Gran Hermano Uruguay final",
         "GHU final",
         "conciertos diciembre Uruguay",
-        "Gilberto Santa Rosa Uruguay"
+        "Gilberto Santa Rosa Uruguay",
+        "Cuarteto de Nos Rambla",
+        "Serú Girán Antel Arena",
+        "Carnaval de las Promesas Teatro de Verano",
+        "Vela Puerca 30 años disco en vivo"
       ],
       "series": [
         {
@@ -120,6 +124,15 @@
           "x_engagement": 2,
           "x_views": 1200,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 5
         }
       ]
     },
@@ -128,7 +141,9 @@
       "aliases": [
         "CERES Uruguay crecimiento",
         "bajo crecimiento Uruguay",
-        "economía discrecional"
+        "economía discrecional",
+        "perspectivas inflacionarias Uruguay",
+        "BCU meta 4.5%"
       ],
       "series": [
         {
@@ -138,6 +153,15 @@
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 2,
+          "x_engagement": 9,
+          "x_views": 728,
           "news_articles": 1
         }
       ]
@@ -163,12 +187,14 @@
       ]
     },
     "aperitivos_premium_campari_aperol": {
-      "label": "Aperitivos premium Campari y Aperol",
+      "label": "Aperitivos y vino premium como competencia",
       "aliases": [
         "Campari Uruguay",
         "Aperol Uruguay",
         "Carrau CIA bebidas",
-        "aperitivo verano Uruguay"
+        "aperitivo verano Uruguay",
+        "vino uruguayo cata",
+        "vino mercado local fiestas"
       ],
       "series": [
         {
@@ -179,6 +205,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -240,6 +275,80 @@
           "news_articles": 1
         }
       ]
+    },
+    "futbol_pretemporada_copa_verano": {
+      "label": "Fútbol uruguayo en pretemporada y copa de verano",
+      "aliases": [
+        "Nacional Boca copa oficial verano",
+        "Nacional mercado de pases Facundo Mallo",
+        "uruguayos despedida Tevez Merentiel Lodeiro"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 3
+        }
+      ]
+    },
+    "temporada_estival_uy_activada": {
+      "label": "Temporada estival Uruguay activada con beneficios",
+      "aliases": [
+        "IVA cero turistas gastronomía verano Uruguay",
+        "Punta del Este cruceros 150000 pasajeros temporada"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
+        }
+      ]
+    },
+    "pilsen_identidad_uruguaya_cotidiana": {
+      "label": "Pilsen como código cotidiano uruguayo",
+      "aliases": [
+        "Pilsen Patricia",
+        "cerveza cotidiana uruguaya",
+        "Pilsen rock uruguayo"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 1,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        }
+      ]
+    },
+    "heineken_industrial_accesible_uy": {
+      "label": "Heineken leída como industrial accesible",
+      "aliases": [
+        "Heineken clase social Uruguay",
+        "Heineken opción industrial"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 1,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        }
+      ]
     }
   },
   "pillars": {
@@ -270,6 +379,15 @@
           "x_volume": 5,
           "x_engagement": 28,
           "x_views": 2793,
+          "news_articles": 0
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
           "news_articles": 0
         }
       ]
@@ -302,6 +420,15 @@
           "x_engagement": 5,
           "x_views": 327,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
         }
       ]
     },
@@ -333,6 +460,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 2,
+          "x_engagement": 9,
+          "x_views": 728,
+          "news_articles": 2
         }
       ]
     },
@@ -360,6 +496,15 @@
           "period_id": "2026-W51",
           "from_date": "2026-12-14",
           "to_date": "2026-12-15",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
@@ -395,6 +540,15 @@
           "x_engagement": 4,
           "x_views": 115,
           "news_articles": 0
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
         }
       ]
     },
@@ -426,6 +580,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 2
         }
       ]
     },
@@ -456,6 +619,15 @@
           "x_volume": 5,
           "x_engagement": 2,
           "x_views": 1200,
+          "news_articles": 2
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-20",
+          "to_date": "2026-12-21",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
           "news_articles": 2
         }
       ]
