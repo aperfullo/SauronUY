@@ -1,46 +1,87 @@
 {
   "overview": {
     "portales": {
-      "summary": "El inicio de la temporada de verano uruguaya combina el final histórico de Gran Hermano Uruguay como gran ocasión social, el regreso de conciertos masivos en Antel Arena, la presión competitiva de aperitivos premium que cierran 2026 con 20% de crecimiento, una leve corrección en el diferencial de precios Salto-Concordia y la actuación de Biguá en la Basketball Champions League como motor deportivo regional."
+      "summary": "La agenda uruguaya combina rituales culturales masivos (Vela Puerca, Cuarteto de Nos, Serú Girán, Carnaval de las Promesas), apertura de la temporada de verano con beneficios fiscales y cruceros, fútbol doméstico en pleno mercado de pases y gastronomía festiva como ocasión sensorial."
     }
   },
   "pilares": {
+    "WELLNESS": [],
+    "SOCIALIZATION": [
+      {
+        "titulo_corto": "Cuarteto de Nos cruza generaciones",
+        "resumen": "El show gratuito en la Rambla reunió a público joven y veterano, confirmando el recital al aire libre como ritual social intergeneracional natural para la cerveza.",
+        "medio": "El País (tvshow)",
+        "url": "https://www.elpais.com.uy/tvshow/musica/cronica-de-el-cuarteto-de-nos-en-la-rambla-una-noche-rara-porfiada-y-repleta-de-clasicos-que-cruzan-generaciones"
+      },
+      {
+        "titulo_corto": "Serú Girán enciende el Antel Arena",
+        "resumen": "Lebón y Aznar reviven el repertorio de Serú Girán en Antel Arena: un ritual nostálgico rioplatense que concentra ocasión de salida premium entre adultos.",
+        "medio": "El País (tvshow)",
+        "url": "https://www.elpais.com.uy/tvshow/musica/seru-giran-por-lebon-y-aznar-en-el-antel-arena-la-fiesta-de-una-de-las-grandes-bandas-del-rio-de-la-plata"
+      }
+    ],
     "AFFORDABILITY": [
       {
-        "titulo_corto": "Diferencial Salto-Concordia repunta",
-        "resumen": "El diferencial de precios entre Salto (Uruguay) y Concordia (Argentina) registró un leve repunte, señal de que la presión económica sigue empujando al consumidor fronterizo a comparar precios entre ambos países y condiciona el consumo discrecional en la región norte.",
-        "medio": "La Diaria",
-        "url": "https://ladiaria.com.uy/economia/articulo/2026/12/leve-repunte-del-diferencial-de-precios-entre-salto-y-concordia"
+        "titulo_corto": "IVA cero turistas en gastronomía",
+        "resumen": "Uruguay reactiva IVA cero para turistas extranjeros en bares y restaurantes durante el verano, buscando empujar la salida gastronómica y amortiguar el precio real del consumo fuera del hogar.",
+        "medio": "El Observador",
+        "url": "https://www.elobservador.com.uy/economia-y-empresas/temporada-uruguay-aplica-beneficios-gastronomia-turistas-y-residentes-el-verano-n6067915"
+      },
+      {
+        "titulo_corto": "Inflación anclada a la meta del BCU",
+        "resumen": "La diaria analiza perspectivas inflacionarias en torno al 4,5% del BCU: expectativas estables y precios bajo control dejan margen para sostener consumo discrecional sin trade-down fuerte.",
+        "medio": "la diaria",
+        "url": "https://ladiaria.com.uy/economia/articulo/2026/12/sobre-las-perspectivas-inflacionarias"
       }
     ],
     "IMAGE": [
       {
-        "titulo_corto": "Campari y Aperol crecen 20% en Uruguay",
-        "resumen": "Carrau & CIA cerró 2026 con crecimiento real por encima de la economía uruguaya, impulsado por Campari, Aperol y Tarapacá. Los aperitivos italianos ganan imagen premium y ocupan ocasiones de socialización que compiten directamente con la cerveza.",
+        "titulo_corto": "Vela Puerca celebra 30 años",
+        "resumen": "La banda editará un disco en vivo con los clásicos del show que reunió 40 mil personas en Punta Carretas, consolidando su marca cultural como símbolo rockero uruguayo.",
+        "medio": "Telenoche",
+        "url": "https://www.telenoche.com.uy/espectaculos/la-vela-puerca-revive-la-fiesta-sus-30-anos-un-nuevo-disco-vivo-n5408850"
+      }
+    ],
+    "FLAVOR": [
+      {
+        "titulo_corto": "La física del turrón artesano",
+        "resumen": "El País explora cómo cuatro ingredientes se vuelven turrón vía reacciones de Maillard, vitrificación y textura: una lectura sensorial que valora el sabor premium de temporada.",
+        "medio": "El País",
+        "url": "https://www.elpais.com.uy/bienestar/nutricion/la-ciencia-detras-del-turron-por-que-un-dulce-de-cuatro-ingredientes-es-una-obra-maestra-de-la-fisica-y-la-quimica"
+      },
+      {
+        "titulo_corto": "Tienda Inglesa arma la mesa de Navidad",
+        "resumen": "Tienda Inglesa comunica regalos, sabores y descuentos para Navidad, ocasión clave en que supermercado premium define el menú festivo y abre espacio para cerveza como acompañamiento.",
         "medio": "InfoNegocios",
-        "url": "https://infonegocios.biz/nota-principal/carrau-cia-cierra-un-ano-de-crecimiento-y-prepara-mas-innovacion-para-2027"
+        "url": "https://infonegocios.biz/infopublicidad/regalos-sabores-y-descuentos-para-celebrar-la-navidad-es-en-tienda-inglesa"
       }
     ],
     "SPORTS": [
       {
-        "titulo_corto": "Biguá pierde ante Gimnasia en la BCLA",
-        "resumen": "Biguá cayó 69-74 ante Gimnasia de Comodoro Rivadavia en el Estadio 8 de Junio de Paysandú por la Basketball Champions League Americas, generando una ocasión deportiva regional que moviliza audiencias y consumo en el interior del país.",
-        "medio": "Ovación / El País",
-        "url": "https://www.elpais.com.uy/ovacion/basquetbol/bigua-vs-gimnasia-de-comodoro-rivadavia-en-vivo-por-la-basketball-champions-league-americas-segundo-juego-del-pato"
+        "titulo_corto": "Uruguayos en despedida de Tevez",
+        "resumen": "Merentiel y Lodeiro protagonizan la despedida de Tevez en La Bombonera; el fútbol rioplatense se vuelve a leer en clave uruguaya y refuerza la pertenencia hinchada-cerveza.",
+        "medio": "El Observador",
+        "url": "https://www.elobservador.com.uy/futbol-internacional/despedida-carlos-tevez-las-figuras-que-estaran-presentes-y-los-unicos-uruguayos-invitados-n6067809"
+      },
+      {
+        "titulo_corto": "Nacional y Boca van por copa oficial",
+        "resumen": "Nacional y Boca encaminan una copa internacional de verano con rango de título oficial, generando una nueva ocasión de consumo futbolero y oportunidad de patrocinio para la categoría.",
+        "medio": "Ovación",
+        "url": "https://www.elpais.com.uy/ovacion/futbol/nacional-y-boca-encaminan-la-disputa-de-una-copa-internacional-para-el-verano-valdra-como-titulo-oficial"
       }
     ],
     "EVENTS": [
       {
-        "titulo_corto": "Gran Hermano Uruguay tiene su primer ganador",
-        "resumen": "Facundo Fernández se consagró primer ganador de Gran Hermano Uruguay en la final del 14 de diciembre en Canal 10. El evento generó una ocasión social masiva: familias y grupos reunidos viendo la final en vivo, con alto potencial de consumo de cerveza en el hogar.",
-        "medio": "El País TVShow",
-        "url": "https://www.elpais.com.uy/tvshow/tv-y-radio/gran-hermano-uruguay-tiene-a-su-primer-ganador-asi-fue-la-emocionante-definicion-del-reality-de-canal-10"
+        "titulo_corto": "Carnaval de las Promesas arranca",
+        "resumen": "El Teatro de Verano abre el Carnaval de las Promesas con entradas accesibles, encendiendo el calendario cultural montevideano con ocasiones nocturnas de consumo social.",
+        "medio": "El País (tvshow)",
+        "url": "https://www.elpais.com.uy/tvshow/teatro-y-carnaval/fixture-de-la-primera-rueda-del-carnaval-de-las-promesas-en-el-teatro-de-verano-dias-y-precio-de-las-entradas"
       },
       {
-        "titulo_corto": "Gilberto Santa Rosa vuelve a Antel Arena",
-        "resumen": "El salsero venezolano regresa a Uruguay el 11 de agosto de 2027 en Antel Arena. Con entradas a la venta desde el 17 de diciembre, la noticia activa la planificación de salidas y el consumo anticipado alrededor de un evento de música en vivo de alta convocatoria.",
-        "medio": "El País TVShow",
-        "url": "https://www.elpais.com.uy/tvshow/musica/gilberto-santa-rosa-vuelve-a-uruguay-con-su-nueva-gira-fecha-lugar-precios-y-como-comprar-las-entradas"
+        "titulo_corto": "Punta del Este reactiva cruceros",
+        "resumen": "La temporada 2026-2027 trae 45 escalas y 150.000 cruceristas a Punta del Este, inyectando demanda estival en bares, restaurantes y actividades de playa relevantes para la cerveza.",
+        "medio": "la diaria",
+        "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/punta-del-este-recibira-cruceros-de-mayor-porte-y-un-total-de-150000-pasajeros-en-temporada"
       }
     ]
   }
