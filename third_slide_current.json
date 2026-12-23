@@ -3,36 +3,26 @@
   "methodology_version": "sauron_insights_v3_weekly",
   "period": {
     "period_id": "2026-W52",
-    "from_date": "2026-12-20",
-    "to_date": "2026-12-21",
+    "from_date": "2026-12-22",
+    "to_date": "2026-12-23",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "agenda_festiva_diciembre",
-        "title": "Agenda cultural masiva encadena ocasiones",
-        "summary": "Cuarteto de Nos en la Rambla, Serú Girán en Antel Arena, el Carnaval de las Promesas y la Vela Puerca se superponen: diciembre concentra ocasiones nocturnas y masivas de consumo social.",
-        "current_value": 5,
+        "topic_id": "bebidas_rtd_premium_verano_uy",
+        "title": "RTDs y premium avanzan en el verano uruguayo",
+        "summary": "Vamos Spritzz (25.000 latas en dos meses) y Tequila 1800 (masterclass premium en Montevideo) compiten por la ventana estival de la cerveza: uno en el canal de lata, el otro en el espacio premium.",
+        "current_value": 2,
         "historical_value": null,
         "source_support": [
           "news"
         ]
       },
       {
-        "topic_id": "futbol_pretemporada_copa_verano",
-        "title": "Fútbol uruguayo entra a verano competitivo",
-        "summary": "Nacional-Boca encaminan una copa oficial de verano y los uruguayos protagonizan la despedida de Tevez, creando ventana de patrocinio y ocasiones cerveceras en pretemporada.",
-        "current_value": 3,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
-        "topic_id": "temporada_estival_uy_activada",
-        "title": "Temporada estival se activa con beneficios",
-        "summary": "IVA cero en gastronomía para turistas y 150.000 cruceristas en Punta del Este reactivan la salida veraniega, expandiendo ocasiones de consumo fuera del hogar para la categoría.",
+        "topic_id": "asado_navidad_tension_foica",
+        "title": "El asado navideño bajo presión: paro FOICA",
+        "summary": "El paro de FOICA redujo entregas de carne previo a Nochebuena y forzó sustitución con carne importada. La ocasión más importante del año para la cerveza uruguaya queda restringida justo en su momento cúspide.",
         "current_value": 2,
         "historical_value": null,
         "source_support": [
@@ -40,46 +30,92 @@
         ]
       }
     ],
-    "persistent": [],
-    "declining": []
+    "persistent": [
+      {
+        "topic_id": "temporada_estival_uy_activada",
+        "title": "Temporada estival en plena activación multicanal",
+        "summary": "Open Park PDE (21 shows), Patio Adentro en La Paloma (9 noches de música) y el boliche de Rocha se activan en simultáneo: la mayor ventana de consumo out-of-home ya está en marcha en la costa uruguaya.",
+        "current_value": 4,
+        "historical_value": null,
+        "source_support": [
+          "news"
+        ]
+      },
+      {
+        "topic_id": "agenda_festiva_diciembre",
+        "title": "Agenda navideña en su momento cúspide",
+        "summary": "Corona encabeza búsquedas de bebidas navideñas 2026, el alcohol entra en la agenda de salud de las fiestas y la mesa navideña (vitel toné) refuerza las ocasiones hogareñas de consumo.",
+        "current_value": 3,
+        "historical_value": null,
+        "source_support": [
+          "news"
+        ]
+      },
+      {
+        "topic_id": "cautela_economica_bajo_crecimiento",
+        "title": "Mediocridad estable: cautela económica en 2027",
+        "summary": "El balance 2026 describe crecimiento modesto e inflación difícil de gestionar. El consumo discrecional enfrenta un 2027 sin vientos a favor, presionando formatos accesibles y propuestas de valor.",
+        "current_value": 1,
+        "historical_value": null,
+        "source_support": [
+          "news"
+        ]
+      }
+    ],
+    "declining": [
+      {
+        "topic_id": "futbol_pretemporada_copa_verano",
+        "title": "Pretemporada y Copa de Verano se atenúan",
+        "summary": "Emergió el período previo pero sin presencia directa en el actual: el movimiento deportivo se concentra en turf (José Pedro Ramírez, 6/1) y el mercado de pases de Liga AUF, no en fútbol en pretemporada.",
+        "current_value": 0,
+        "historical_value": null,
+        "source_support": [
+          "news"
+        ]
+      },
+      {
+        "topic_id": "copa_libertadores_mega_ocasion",
+        "title": "Copa Libertadores: la mega-ocasión se apagó",
+        "summary": "La Copa Libertadores desapareció del ciclo de noticias; su tracción en portales y X es nula, dejando un vacío de mega-ocasión deportiva colectiva hasta la siguiente edición en marzo 2027.",
+        "current_value": 0,
+        "historical_value": null,
+        "source_support": [
+          "news"
+        ]
+      }
+    ]
   },
   "market_radar": {
     "brand": [
       {
-        "entity": "Pilsen",
-        "headline": "Pilsen como código cotidiano uruguayo",
-        "summary": "Usuarios asocian Pilsen a momentos cotidianos y la comparan con otras marcas: la marca aparece como código de uruguayez instalado, con territorio rock y barrio disponibles para activar.",
+        "entity": "Corona",
+        "headline": "Top búsqueda de bebidas en Navidad 2026",
+        "summary": "Corona aparece entre las marcas de bebidas más buscadas para Navidad 2026, consolidando su territorialidad en la ocasión festiva de mayor volumen del año: celebraciones hogareñas y regalos.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Música en vivo",
-        "headline": "Música en vivo como ritual de encuentro masivo",
-        "summary": "Rambla, Antel Arena y Teatro de Verano concentran recitales que cruzan generaciones: la categoría encuentra ocasiones de consumo urbano con alto volumen social.",
+        "entity": "Categoría",
+        "headline": "El verano activa múltiples venues en la costa",
+        "summary": "Open Park PDE (21 shows), Patio Adentro La Paloma (9 noches) y el boliche de Rocha convergen en un verano de alta densidad: múltiples ventanas de activación simultáneas en la costa durante enero y febrero.",
         "asset_key": null
       },
       {
-        "entity": "Temporada veraniega",
-        "headline": "Gastronomía estival se abarata para extranjeros",
-        "summary": "IVA cero a turistas sumado a cruceros masivos en Punta del Este recalienta la ocasión fuera del hogar y empuja consumo premium ligado a playa, balneario y nocturnidad costera.",
+        "entity": "Categoría",
+        "headline": "Moderación en fiestas: una barrera que crece",
+        "summary": "Cardiólogos advierten sobre alcohol en las fiestas navideñas, reforzando moderación en el pico del año. Las opciones sin alcohol o baja graduación en la mesa navideña muestran señales de crecimiento.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Heineken",
-        "headline": "Heineken leída como industrial accesible",
-        "summary": "Posteos uruguayos clasifican a Heineken como opción industrial accesible frente a marcas locales: la posicionan como referencia funcional sin territorio cultural propio en Uruguay.",
-        "asset_key": null
-      },
-      {
-        "entity": "Vino",
-        "headline": "Vino uruguayo reclama mesa festiva",
-        "summary": "Contenidos de cata y mercado local empujan al vino como alternativa premium para fiestas y asados; disputa ocasión cerveza en mesa de Navidad y Año Nuevo.",
+        "entity": "Vamos Spritzz / Tequila 1800",
+        "headline": "RTD y tequila premium compiten por el verano",
+        "summary": "Vamos Spritzz (25.000 latas, RTD italiano) y Tequila 1800 (masterclass premium en Montevideo) compiten por la ventana estival de la cerveza: uno en el canal de lata, el otro en el espacio premium.",
         "asset_key": null
       }
     ],
-    "takeaway": "Diciembre uruguayo encadena música, fútbol y verano como ocasiones concentradas donde Pilsen compite con vino premium y Heineken funcional."
+    "takeaway": "Verano activo en la costa y asado en tensión por FOICA: la categoría enfrenta presión en su momento más intenso mientras el spritz en lata avanza. Corona lidera en Navidad."
   }
 }

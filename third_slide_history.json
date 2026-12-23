@@ -5,7 +5,9 @@
     "copa_libertadores_mega_ocasion": {
       "label": "Copa Libertadores como mega-ocasión",
       "aliases": [
-        "final libertadores montevideo"
+        "final libertadores montevideo",
+        "Copa Libertadores Uruguay",
+        "mega-ocasión continental"
       ],
       "series": [
         {
@@ -16,6 +18,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 4
+        },
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
         }
       ]
     },
@@ -104,7 +115,9 @@
         "Cuarteto de Nos Rambla",
         "Serú Girán Antel Arena",
         "Carnaval de las Promesas Teatro de Verano",
-        "Vela Puerca 30 años disco en vivo"
+        "Vela Puerca 30 años disco en vivo",
+        "fiestas diciembre Uruguay",
+        "agenda navideña Uruguay"
       ],
       "series": [
         {
@@ -127,12 +140,12 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
-          "news_articles": 5
+          "news_articles": 3
         }
       ]
     },
@@ -143,7 +156,9 @@
         "bajo crecimiento Uruguay",
         "economía discrecional",
         "perspectivas inflacionarias Uruguay",
-        "BCU meta 4.5%"
+        "BCU meta 4.5%",
+        "mediocridad estable Uruguay",
+        "crecimiento modesto 2026-2027"
       ],
       "series": [
         {
@@ -157,11 +172,11 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
-          "x_volume": 2,
-          "x_engagement": 9,
-          "x_views": 728,
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
           "news_articles": 1
         }
       ]
@@ -281,17 +296,19 @@
       "aliases": [
         "Nacional Boca copa oficial verano",
         "Nacional mercado de pases Facundo Mallo",
-        "uruguayos despedida Tevez Merentiel Lodeiro"
+        "uruguayos despedida Tevez Merentiel Lodeiro",
+        "pretemporada fútbol Uruguay",
+        "Copa Verano Uruguay"
       ],
       "series": [
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
-          "news_articles": 3
+          "news_articles": 0
         }
       ]
     },
@@ -299,17 +316,19 @@
       "label": "Temporada estival Uruguay activada con beneficios",
       "aliases": [
         "IVA cero turistas gastronomía verano Uruguay",
-        "Punta del Este cruceros 150000 pasajeros temporada"
+        "Punta del Este cruceros 150000 pasajeros temporada",
+        "temporada verano Uruguay",
+        "verano Uruguay activado"
       ],
       "series": [
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
-          "news_articles": 2
+          "news_articles": 4
         }
       ]
     },
@@ -349,6 +368,43 @@
           "news_articles": 0
         }
       ]
+    },
+    "bebidas_rtd_premium_verano_uy": {
+      "label": "Bebidas RTD y premium en verano Uruguay",
+      "aliases": [
+        "spritz Uruguay",
+        "RTD Uruguay verano",
+        "bebidas alternativas verano"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
+        }
+      ]
+    },
+    "asado_navidad_tension_foica": {
+      "label": "Asado navideño en tensión (FOICA)",
+      "aliases": [
+        "paro FOICA carne navidad",
+        "asado navidad restringido"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W52",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
+        }
+      ]
     }
   },
   "pillars": {
@@ -383,12 +439,12 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
-          "x_volume": 0,
-          "x_engagement": 0,
-          "x_views": 0,
-          "news_articles": 0
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": 8,
+          "x_engagement": 10,
+          "x_views": 4500,
+          "news_articles": 1
         }
       ]
     },
@@ -423,11 +479,11 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
-          "x_volume": 0,
-          "x_engagement": 0,
-          "x_views": 0,
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": 7,
+          "x_engagement": 335,
+          "x_views": 448462,
           "news_articles": 2
         }
       ]
@@ -463,11 +519,11 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
-          "x_volume": 2,
-          "x_engagement": 9,
-          "x_views": 728,
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
+          "x_volume": 1,
+          "x_engagement": 3,
+          "x_views": 84,
           "news_articles": 2
         }
       ]
@@ -503,12 +559,12 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
-          "news_articles": 1
+          "news_articles": 2
         }
       ]
     },
@@ -543,8 +599,8 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
@@ -583,12 +639,12 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
-          "news_articles": 2
+          "news_articles": 1
         }
       ]
     },
@@ -623,8 +679,8 @@
         },
         {
           "period_id": "2026-W52",
-          "from_date": "2026-12-20",
-          "to_date": "2026-12-21",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-23",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
