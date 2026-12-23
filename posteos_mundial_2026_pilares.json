@@ -1,87 +1,94 @@
 {
   "overview": {
     "portales": {
-      "summary": "La agenda uruguaya combina rituales culturales masivos (Vela Puerca, Cuarteto de Nos, Serú Girán, Carnaval de las Promesas), apertura de la temporada de verano con beneficios fiscales y cruceros, fútbol doméstico en pleno mercado de pases y gastronomía festiva como ocasión sensorial."
+      "summary": "El período navideño activa simultáneamente tres tensiones clave: el costo del asado y la economía modesta presionan el consumo discrecional; la temporada estival en el Este y los ciclos de música en la costa consolidan ocasiones de encuentro al aire libre; y la irrupción de nuevas bebidas (spritz en lata, tequila premium) y la presencia de Corona entre los regalos más buscados señalan un mercado en disputa por el espacio refrescante del verano."
     }
   },
   "pilares": {
-    "WELLNESS": [],
+    "WELLNESS": [
+      {
+        "titulo_corto": "Alcohol y corazón en fiestas",
+        "resumen": "Cardiólogos advierten que el calor del verano, el alcohol y las comidas pesadas de Nochebuena y Año Nuevo potencian el riesgo cardiovascular; la moderación y la hidratación aparecen como la señal dominante en salud festiva.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Modo-saludable/Como-cuidar-el-corazon-en-las-fiestas-calor-alcohol-comida-pesada-y-discusiones-uc986482"
+      }
+    ],
     "SOCIALIZATION": [
       {
-        "titulo_corto": "Cuarteto de Nos cruza generaciones",
-        "resumen": "El show gratuito en la Rambla reunió a público joven y veterano, confirmando el recital al aire libre como ritual social intergeneracional natural para la cerveza.",
-        "medio": "El País (tvshow)",
-        "url": "https://www.elpais.com.uy/tvshow/musica/cronica-de-el-cuarteto-de-nos-en-la-rambla-una-noche-rara-porfiada-y-repleta-de-clasicos-que-cruzan-generaciones"
+        "titulo_corto": "Patio Adentro vuelve a La Paloma",
+        "resumen": "El ciclo de música en vivo regresa en enero con nueve noches en el patio de La Onda, La Paloma: artistas como Hugo Fattoruso y Papina de Palma convierten la costa de Rocha en un punto de encuentro comunitario de la temporada.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Patio-Adentro-vuelve-a-La-Paloma-con-nueve-noches-de-musica-en-vivo-uc986421"
       },
       {
-        "titulo_corto": "Serú Girán enciende el Antel Arena",
-        "resumen": "Lebón y Aznar reviven el repertorio de Serú Girán en Antel Arena: un ritual nostálgico rioplatense que concentra ocasión de salida premium entre adultos.",
-        "medio": "El País (tvshow)",
-        "url": "https://www.elpais.com.uy/tvshow/musica/seru-giran-por-lebon-y-aznar-en-el-antel-arena-la-fiesta-de-una-de-las-grandes-bandas-del-rio-de-la-plata"
+        "titulo_corto": "Boliche histórico regresa a La Paloma",
+        "resumen": "Rocha anunció la reapertura de un boliche icónico en La Paloma para fines de diciembre y una agenda de fiestas en la playa con Rocha Music desde el 2 de enero; la nocturnidad veraniega de la costa de Rocha vuelve a tener programación formal.",
+        "medio": "Telenoche",
+        "url": "https://www.telenoche.com.uy/nacionales/rocha-anuncio-el-regreso-un-boliche-historico-la-paloma-y-el-calendario-fiestas-la-playa-n5408931"
       }
     ],
     "AFFORDABILITY": [
       {
-        "titulo_corto": "IVA cero turistas en gastronomía",
-        "resumen": "Uruguay reactiva IVA cero para turistas extranjeros en bares y restaurantes durante el verano, buscando empujar la salida gastronómica y amortiguar el precio real del consumo fuera del hogar.",
-        "medio": "El Observador",
-        "url": "https://www.elobservador.com.uy/economia-y-empresas/temporada-uruguay-aplica-beneficios-gastronomia-turistas-y-residentes-el-verano-n6067915"
+        "titulo_corto": "El asado de Navidad, en riesgo",
+        "resumen": "El paro de FOICA redujo las entregas de carne en las carnicerías previo a Nochebuena y forzó a sustituir con más carne importada; el clásico asado navideño uruguayo queda restringido justo en la ocasión de consumo más importante del año.",
+        "medio": "El País Uruguay",
+        "url": "https://www.elpais.com.uy/negocios/noticias/el-asado-esta-restringido-carniceros-advierten-por-menos-entregas-y-mas-carne-importada-tras-el-paro-del-gremio"
       },
       {
-        "titulo_corto": "Inflación anclada a la meta del BCU",
-        "resumen": "La diaria analiza perspectivas inflacionarias en torno al 4,5% del BCU: expectativas estables y precios bajo control dejan margen para sostener consumo discrecional sin trade-down fuerte.",
-        "medio": "la diaria",
-        "url": "https://ladiaria.com.uy/economia/articulo/2026/12/sobre-las-perspectivas-inflacionarias"
+        "titulo_corto": "Uruguay 2027: crecimiento modesto y sin despegue",
+        "resumen": "El balance de 2026 describe una 'mediocridad estable': sin crisis pero con bajo crecimiento, inflación más difícil de gestionar y frente fiscal como principal preocupación. El consumo discrecional enfrenta un 2027 sin vientos a favor.",
+        "medio": "El País Uruguay",
+        "url": "https://www.elpais.com.uy/economia-y-mercado/balance-2026-y-perspectivas-2027-la-mediocridad-estable-uruguaya"
       }
     ],
     "IMAGE": [
       {
-        "titulo_corto": "Vela Puerca celebra 30 años",
-        "resumen": "La banda editará un disco en vivo con los clásicos del show que reunió 40 mil personas en Punta Carretas, consolidando su marca cultural como símbolo rockero uruguayo.",
-        "medio": "Telenoche",
-        "url": "https://www.telenoche.com.uy/espectaculos/la-vela-puerca-revive-la-fiesta-sus-30-anos-un-nuevo-disco-vivo-n5408850"
+        "titulo_corto": "Corona, la cerveza más buscada en Navidad",
+        "resumen": "En el relevamiento de los productos más buscados por los uruguayos para Navidad 2026, la cerveza lidera las bebidas y Corona aparece entre las marcas más buscadas junto a whisky Jack Daniel's y Johnnie Walker, reforzando su posicionamiento en la ocasión festiva.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Navidad-2026-cuales-son-los-regalos-y-productos-mas-buscados-por-los-uruguayos-uc986542"
+      },
+      {
+        "titulo_corto": "Tequila 1800 apuesta por Uruguay",
+        "resumen": "Casa Cuervo presentó 1800 en Montevideo con una masterclass y maridaje que busca instalar el tequila como experiencia premium más allá del shot; la apuesta por consumidores que buscan coctelería de autor y degustación consciente marca una presión competitiva creciente sobre el espacio premium de las bebidas.",
+        "medio": "InfoNegocios",
+        "url": "https://infonegocios.biz/plus/tequila-1800-busca-conquistar-nuevos-paladares-y-apuesta-por-uruguay"
       }
     ],
     "FLAVOR": [
       {
-        "titulo_corto": "La física del turrón artesano",
-        "resumen": "El País explora cómo cuatro ingredientes se vuelven turrón vía reacciones de Maillard, vitrificación y textura: una lectura sensorial que valora el sabor premium de temporada.",
-        "medio": "El País",
-        "url": "https://www.elpais.com.uy/bienestar/nutricion/la-ciencia-detras-del-turron-por-que-un-dulce-de-cuatro-ingredientes-es-una-obra-maestra-de-la-fisica-y-la-quimica"
+        "titulo_corto": "Spritz en lata conquista el verano uruguayo",
+        "resumen": "Vamos Spritzz, lanzado por un emprendedor sudafricano, vendió 25.000 latas en dos meses en Uruguay; la propuesta de un spritz italiano en formato RTD apunta a la misma ocasión refrescante de verano que la cerveza, instalando competencia directa en el canal de lata.",
+        "medio": "InfoNegocios",
+        "url": "https://infonegocios.biz/plus/un-sudafricano-le-pone-burbujas-al-verano-uruguayo-y-ya-vendio-25-000-latas-de-su-version-del-spritz-italiano"
       },
       {
-        "titulo_corto": "Tienda Inglesa arma la mesa de Navidad",
-        "resumen": "Tienda Inglesa comunica regalos, sabores y descuentos para Navidad, ocasión clave en que supermercado premium define el menú festivo y abre espacio para cerveza como acompañamiento.",
-        "medio": "InfoNegocios",
-        "url": "https://infonegocios.biz/infopublicidad/regalos-sabores-y-descuentos-para-celebrar-la-navidad-es-en-tienda-inglesa"
+        "titulo_corto": "Vitel toné, el clásico navideño que sigue vigente",
+        "resumen": "Montevideo Portal publica la receta del vitel toné como el plato más identificado con la mesa de Nochebuena uruguaya; el ritual gastronómico navideño (peceto, anchoas, alcaparras) refuerza las ocasiones de consumo de bebidas frías en el hogar durante las fiestas.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Vitel-tone-el-origen-del-clasico-de-la-mesa-navidena-y-como-prepararlo-en-casa-uc986454"
       }
     ],
     "SPORTS": [
       {
-        "titulo_corto": "Uruguayos en despedida de Tevez",
-        "resumen": "Merentiel y Lodeiro protagonizan la despedida de Tevez en La Bombonera; el fútbol rioplatense se vuelve a leer en clave uruguaya y refuerza la pertenencia hinchada-cerveza.",
-        "medio": "El Observador",
-        "url": "https://www.elobservador.com.uy/futbol-internacional/despedida-carlos-tevez-las-figuras-que-estaran-presentes-y-los-unicos-uruguayos-invitados-n6067809"
-      },
-      {
-        "titulo_corto": "Nacional y Boca van por copa oficial",
-        "resumen": "Nacional y Boca encaminan una copa internacional de verano con rango de título oficial, generando una nueva ocasión de consumo futbolero y oportunidad de patrocinio para la categoría.",
-        "medio": "Ovación",
-        "url": "https://www.elpais.com.uy/ovacion/futbol/nacional-y-boca-encaminan-la-disputa-de-una-copa-internacional-para-el-verano-valdra-como-titulo-oficial"
+        "titulo_corto": "Gran Premio José Pedro Ramírez a gatera llena",
+        "resumen": "El Gran Premio José Pedro Ramírez 2026 —la carrera más importante del turf uruguayo— se correrá el 6 de enero con las 16 gateras completas, mostrando el alto interés en la temporada estival de Maroñas y consolidando una ocasión de consumo y socialización de alto alcance.",
+        "medio": "Ovación / El País",
+        "url": "https://www.elpais.com.uy/ovacion/turf/los-nombres-de-los-pre-anotados-del-jose-pedro-ramirez-ya-estan-e-indica-que-se-corre-a-gatera-llena"
       }
     ],
     "EVENTS": [
       {
-        "titulo_corto": "Carnaval de las Promesas arranca",
-        "resumen": "El Teatro de Verano abre el Carnaval de las Promesas con entradas accesibles, encendiendo el calendario cultural montevideano con ocasiones nocturnas de consumo social.",
-        "medio": "El País (tvshow)",
-        "url": "https://www.elpais.com.uy/tvshow/teatro-y-carnaval/fixture-de-la-primera-rueda-del-carnaval-de-las-promesas-en-el-teatro-de-verano-dias-y-precio-de-las-entradas"
+        "titulo_corto": "Open Park: 21 shows en PDE de diciembre a febrero",
+        "resumen": "Open Park extiende la temporada en Punta del Este con 21 eventos entre el 28 de diciembre y el 8 de febrero, incluyendo a Solomun, Jorge Drexler y The Martinez Brothers; es la primera vez que el venue opera en febrero, señalando la extensión del verano festivo en el Este.",
+        "medio": "InfoNegocios",
+        "url": "https://infonegocios.biz/plus/open-park-estira-el-verano-y-apuesta-a-mas-de-eventos-con-figuras-internacionales-en-punta-del-este-de-solomun-a-jorge-drexler"
       },
       {
-        "titulo_corto": "Punta del Este reactiva cruceros",
-        "resumen": "La temporada 2026-2027 trae 45 escalas y 150.000 cruceristas a Punta del Este, inyectando demanda estival en bares, restaurantes y actividades de playa relevantes para la cerveza.",
-        "medio": "la diaria",
-        "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/punta-del-este-recibira-cruceros-de-mayor-porte-y-un-total-de-150000-pasajeros-en-temporada"
+        "titulo_corto": "Arrancó el verano 2027 en el Este",
+        "resumen": "El País repasa el inicio de la temporada estival en Punta del Este con shows, nuevos restaurantes, fiestas y celebridades; la apertura simultánea de múltiples venues y la llegada de figuras internacionales marcan el comienzo de la ventana de mayor consumo fuera del hogar del año.",
+        "medio": "El País Uruguay",
+        "url": "https://www.elpais.com.uy/vida-actual/verano/comenzo-el-verano-2027-shows-restaurantes-fiestas-celebridades-y-novedades-de-la-temporada-en-el-este"
       }
     ]
   }
