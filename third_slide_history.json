@@ -7,7 +7,10 @@
       "aliases": [
         "final libertadores montevideo",
         "Copa Libertadores Uruguay",
-        "mega-ocasión continental"
+        "mega-ocasión continental",
+        "Copa Libertadores cerveza",
+        "final Libertadores",
+        "torneo sudamericano ocasión"
       ],
       "series": [
         {
@@ -23,6 +26,15 @@
           "period_id": "2026-W52",
           "from_date": "2026-12-22",
           "to_date": "2026-12-23",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
           "x_volume": null,
           "x_engagement": null,
           "x_views": null,
@@ -49,10 +61,14 @@
       ]
     },
     "bares_identidad_cultural_montevideo": {
-      "label": "Bares como identidad cultural",
+      "label": "Bares y vida nocturna como identidad cultural de Montevideo",
       "aliases": [
         "bares notables montevideo",
-        "juntadas presenciales"
+        "juntadas presenciales",
+        "Montevideo bares identidad",
+        "vida nocturna Montevideo",
+        "asado noche Montevideo",
+        "Agus Padilla Montevideo"
       ],
       "series": [
         {
@@ -63,6 +79,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     },
@@ -117,7 +142,11 @@
         "Carnaval de las Promesas Teatro de Verano",
         "Vela Puerca 30 años disco en vivo",
         "fiestas diciembre Uruguay",
-        "agenda navideña Uruguay"
+        "agenda navideña Uruguay",
+        "fiestas fin de año Uruguay",
+        "eventos navideños Uruguay",
+        "Noche de las Estrellas Paysandú",
+        "temporada festiva diciembre"
       ],
       "series": [
         {
@@ -146,6 +175,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 3
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 5,
+          "x_engagement": 3,
+          "x_views": 172,
+          "news_articles": 2
         }
       ]
     },
@@ -318,7 +356,11 @@
         "IVA cero turistas gastronomía verano Uruguay",
         "Punta del Este cruceros 150000 pasajeros temporada",
         "temporada verano Uruguay",
-        "verano Uruguay activado"
+        "verano Uruguay activado",
+        "temporada PDE 2026-2027",
+        "verano Uruguay turismo",
+        "InfoCasas Este alquileres",
+        "PDE turismo premium"
       ],
       "series": [
         {
@@ -329,6 +371,15 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 4
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 2
         }
       ]
     },
@@ -389,10 +440,14 @@
       ]
     },
     "asado_navidad_tension_foica": {
-      "label": "Asado navideño en tensión (FOICA)",
+      "label": "Asado como ritual social en temporada de verano",
       "aliases": [
         "paro FOICA carne navidad",
-        "asado navidad restringido"
+        "asado navidad restringido",
+        "asado uruguayo ritual",
+        "Desafío Meat House",
+        "Tienda Inglesa asado",
+        "asado identidad Montevideo"
       ],
       "series": [
         {
@@ -403,6 +458,75 @@
           "x_engagement": null,
           "x_views": null,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
+        }
+      ]
+    },
+    "precios_bebidas_pde_temporada": {
+      "label": "Presión de precios en fiestas y eventos de PDE",
+      "aliases": [
+        "birra cara en PDE",
+        "carta de precios Fragment",
+        "cerveza $41k PDE",
+        "precios eventos electrónicos Uruguay"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        }
+      ]
+    },
+    "cervezas_artesanales_navidad_uy": {
+      "label": "Cervezas artesanales uruguayas para el brindis festivo",
+      "aliases": [
+        "Patricia Navidad",
+        "Zillertal Navidad",
+        "artesanales brindis",
+        "cerveza local Navidad Uruguay"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 0
+        }
+      ]
+    },
+    "ley_energizantes_menores": {
+      "label": "Proyecto de ley que prohíbe energizantes a menores en Uruguay",
+      "aliases": [
+        "regulación bebidas energizantes",
+        "menores bebidas",
+        "Senado ley energizantes",
+        "bebidas categoría regulación"
+      ],
+      "series": [
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": null,
+          "x_engagement": null,
+          "x_views": null,
+          "news_articles": 1
         }
       ]
     }
@@ -445,6 +569,15 @@
           "x_engagement": 10,
           "x_views": 4500,
           "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 2,
+          "x_engagement": 4,
+          "x_views": 83,
+          "news_articles": 1
         }
       ]
     },
@@ -485,6 +618,15 @@
           "x_engagement": 335,
           "x_views": 448462,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 5,
+          "x_engagement": 3,
+          "x_views": 172,
+          "news_articles": 1
         }
       ]
     },
@@ -525,6 +667,15 @@
           "x_engagement": 3,
           "x_views": 84,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 1,
+          "x_engagement": 3,
+          "x_views": 544,
+          "news_articles": 1
         }
       ]
     },
@@ -565,6 +716,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     },
@@ -605,6 +765,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 0
         }
       ]
     },
@@ -641,6 +810,15 @@
           "period_id": "2026-W52",
           "from_date": "2026-12-22",
           "to_date": "2026-12-23",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
           "x_volume": 0,
           "x_engagement": 0,
           "x_views": 0,
@@ -685,6 +863,15 @@
           "x_engagement": 0,
           "x_views": 0,
           "news_articles": 2
+        },
+        {
+          "period_id": "2026-W53",
+          "from_date": "2026-12-22",
+          "to_date": "2026-12-28",
+          "x_volume": 0,
+          "x_engagement": 0,
+          "x_views": 0,
+          "news_articles": 1
         }
       ]
     }

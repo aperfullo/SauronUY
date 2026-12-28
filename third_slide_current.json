@@ -2,61 +2,62 @@
   "schema_version": 3,
   "methodology_version": "sauron_insights_v3_weekly",
   "period": {
-    "period_id": "2026-W52",
+    "period_id": "2026-W53",
     "from_date": "2026-12-22",
-    "to_date": "2026-12-23",
+    "to_date": "2026-12-28",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "bebidas_rtd_premium_verano_uy",
-        "title": "RTDs y premium avanzan en el verano uruguayo",
-        "summary": "Vamos Spritzz (25.000 latas en dos meses) y Tequila 1800 (masterclass premium en Montevideo) compiten por la ventana estival de la cerveza: uno en el canal de lata, el otro en el espacio premium.",
-        "current_value": 2,
+        "topic_id": "precios_bebidas_pde_temporada",
+        "title": "Birra a $41k en Fragment PDE: precios que se viralizan",
+        "summary": "En Fragment (José Ignacio), la cerveza a $41.375 generó conversación viral en X. Los precios de fiestas electrónicas en PDE ponen a prueba el umbral del consumidor y la percepción de valor de la categoría.",
+        "current_value": 0,
         "historical_value": null,
+        "source_support": [
+          "x"
+        ]
+      },
+      {
+        "topic_id": "cervezas_artesanales_navidad_uy",
+        "title": "Artesanales locales para el brindis de Navidad",
+        "summary": "Patricia y Zillertal lideran las recomendaciones de cervezas uruguayas para el brindis navideño; compiten como opción premium con identidad local frente a vinos y tragos en las mesas festivas.",
+        "current_value": 0,
+        "historical_value": null,
+        "source_support": [
+          "x"
+        ]
+      }
+    ],
+    "persistent": [
+      {
+        "topic_id": "agenda_festiva_diciembre",
+        "title": "Las fiestas de diciembre sostienen la ocasión",
+        "summary": "Por cuarto período consecutivo las fiestas de diciembre sostienen la ocasión: Noche de las Estrellas en Paysandú, PDE y fin de año. La categoría tiene ventana concreta de activación en el último tramo del año.",
+        "current_value": 5,
+        "historical_value": 5,
+        "source_support": [
+          "x",
+          "news"
+        ]
+      },
+      {
+        "topic_id": "temporada_estival_uy_activada",
+        "title": "Temporada confirmada: PDE más cara y más visitada",
+        "summary": "La temporada confirma más turistas (+3%) y alquileres 10-12% más caros en el Este. PDE atrae figuras internacionales y concentra las principales ocasiones de consumo de la categoría en verano.",
+        "current_value": 2,
+        "historical_value": 4,
         "source_support": [
           "news"
         ]
       },
       {
         "topic_id": "asado_navidad_tension_foica",
-        "title": "El asado navideño bajo presión: paro FOICA",
-        "summary": "El paro de FOICA redujo entregas de carne previo a Nochebuena y forzó sustitución con carne importada. La ocasión más importante del año para la cerveza uruguaya queda restringida justo en su momento cúspide.",
-        "current_value": 2,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      }
-    ],
-    "persistent": [
-      {
-        "topic_id": "temporada_estival_uy_activada",
-        "title": "Temporada estival en plena activación multicanal",
-        "summary": "Open Park PDE (21 shows), Patio Adentro en La Paloma (9 noches de música) y el boliche de Rocha se activan en simultáneo: la mayor ventana de consumo out-of-home ya está en marcha en la costa uruguaya.",
-        "current_value": 4,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
-        "topic_id": "agenda_festiva_diciembre",
-        "title": "Agenda navideña en su momento cúspide",
-        "summary": "Corona encabeza búsquedas de bebidas navideñas 2026, el alcohol entra en la agenda de salud de las fiestas y la mesa navideña (vitel toné) refuerza las ocasiones hogareñas de consumo.",
-        "current_value": 3,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
-        "topic_id": "cautela_economica_bajo_crecimiento",
-        "title": "Mediocridad estable: cautela económica en 2027",
-        "summary": "El balance 2026 describe crecimiento modesto e inflación difícil de gestionar. El consumo discrecional enfrenta un 2027 sin vientos a favor, presionando formatos accesibles y propuestas de valor.",
+        "title": "El asado como ritual social se reinventa en verano",
+        "summary": "Tienda Inglesa lanzó el Desafío Meat House y Agus Padilla celebró el asado como eje identitario de Montevideo. El ritual del asado supera la tensión navideña y se consolida como espacio cervecero persistente.",
         "current_value": 1,
-        "historical_value": null,
+        "historical_value": 2,
         "source_support": [
           "news"
         ]
@@ -64,21 +65,11 @@
     ],
     "declining": [
       {
-        "topic_id": "futbol_pretemporada_copa_verano",
-        "title": "Pretemporada y Copa de Verano se atenúan",
-        "summary": "Emergió el período previo pero sin presencia directa en el actual: el movimiento deportivo se concentra en turf (José Pedro Ramírez, 6/1) y el mercado de pases de Liga AUF, no en fútbol en pretemporada.",
-        "current_value": 0,
-        "historical_value": null,
-        "source_support": [
-          "news"
-        ]
-      },
-      {
         "topic_id": "copa_libertadores_mega_ocasion",
-        "title": "Copa Libertadores: la mega-ocasión se apagó",
-        "summary": "La Copa Libertadores desapareció del ciclo de noticias; su tracción en portales y X es nula, dejando un vacío de mega-ocasión deportiva colectiva hasta la siguiente edición en marzo 2027.",
+        "title": "Copa Libertadores: la mega-ocasión que se fue",
+        "summary": "La Copa Libertadores generó alta intensidad de noticias en W48 pero desapareció del radar. Con la temporada de fútbol terminada, no hay evento deportivo equivalente en el horizonte inmediato.",
         "current_value": 0,
-        "historical_value": null,
+        "historical_value": 4,
         "source_support": [
           "news"
         ]
@@ -88,34 +79,34 @@
   "market_radar": {
     "brand": [
       {
-        "entity": "Corona",
-        "headline": "Top búsqueda de bebidas en Navidad 2026",
-        "summary": "Corona aparece entre las marcas de bebidas más buscadas para Navidad 2026, consolidando su territorialidad en la ocasión festiva de mayor volumen del año: celebraciones hogareñas y regalos.",
+        "entity": "Pilsen",
+        "headline": "Primera marca en rankings latinoamericanos",
+        "summary": "Pilsen figura como primera opción local en rankings latinoamericanos de cerveza. Su liderazgo doméstico contrasta con la menor tracción de marcas internacionales que dominan otros mercados regionales.",
+        "asset_key": null
+      },
+      {
+        "entity": "Stella Artois",
+        "headline": "Consumo ocasional en verano, presente en PDE",
+        "summary": "Usuarios uruguayos la mencionan como excepción veraniega; también figura en cartas de fiestas de PDE. La temporada estival puede convertirse en vector de posicionamiento premium para la marca.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Categoría",
-        "headline": "El verano activa múltiples venues en la costa",
-        "summary": "Open Park PDE (21 shows), Patio Adentro La Paloma (9 noches) y el boliche de Rocha convergen en un verano de alta densidad: múltiples ventanas de activación simultáneas en la costa durante enero y febrero.",
-        "asset_key": null
-      },
-      {
-        "entity": "Categoría",
-        "headline": "Moderación en fiestas: una barrera que crece",
-        "summary": "Cardiólogos advierten sobre alcohol en las fiestas navideñas, reforzando moderación en el pico del año. Las opciones sin alcohol o baja graduación en la mesa navideña muestran señales de crecimiento.",
+        "entity": "Cervezas artesanales",
+        "headline": "Opciones premium con identidad local para las fiestas",
+        "summary": "Patricia y Zillertal lideran las recomendaciones artesanales para el brindis festivo. El segmento gana protagonismo como alternativa premium identitaria, abriendo espacio para marcas con relato de origen local.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Vamos Spritzz / Tequila 1800",
-        "headline": "RTD y tequila premium compiten por el verano",
-        "summary": "Vamos Spritzz (25.000 latas, RTD italiano) y Tequila 1800 (masterclass premium en Montevideo) compiten por la ventana estival de la cerveza: uno en el canal de lata, el otro en el espacio premium.",
+        "entity": "Vinos y tragos premium",
+        "headline": "Fernet, gin y vinos dominan las cartas festivas",
+        "summary": "Fernet, gin tonic, vodka premium y vinos compiten en fiestas y eventos navideños. La categoría disputa el brindis festivo contra opciones con mayor percepción de sofisticación o identidad nacional.",
         "asset_key": null
       }
     ],
-    "takeaway": "Verano activo en la costa y asado en tensión por FOICA: la categoría enfrenta presión en su momento más intenso mientras el spritz en lata avanza. Corona lidera en Navidad."
+    "takeaway": "La temporada concentra las mejores ocasiones, pero los precios en PDE ponen a prueba la categoría. Asado y artesanales locales son el territorio más sólido para activar."
   }
 }
