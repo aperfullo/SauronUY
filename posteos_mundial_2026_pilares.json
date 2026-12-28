@@ -1,94 +1,56 @@
 {
   "overview": {
     "portales": {
-      "summary": "El período navideño activa simultáneamente tres tensiones clave: el costo del asado y la economía modesta presionan el consumo discrecional; la temporada estival en el Este y los ciclos de música en la costa consolidan ocasiones de encuentro al aire libre; y la irrupción de nuevas bebidas (spritz en lata, tequila premium) y la presencia de Corona entre los regalos más buscados señalan un mercado en disputa por el espacio refrescante del verano."
+      "summary": "El período combina señales de la temporada estival en PDE, regulación de bebidas, orgullo identitario montevideano y el asado como ritual social, en un contexto de costos de verano al alza."
     }
   },
   "pilares": {
     "WELLNESS": [
       {
-        "titulo_corto": "Alcohol y corazón en fiestas",
-        "resumen": "Cardiólogos advierten que el calor del verano, el alcohol y las comidas pesadas de Nochebuena y Año Nuevo potencian el riesgo cardiovascular; la moderación y la hidratación aparecen como la señal dominante en salud festiva.",
-        "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Modo-saludable/Como-cuidar-el-corazon-en-las-fiestas-calor-alcohol-comida-pesada-y-discusiones-uc986482"
-      }
-    ],
-    "SOCIALIZATION": [
-      {
-        "titulo_corto": "Patio Adentro vuelve a La Paloma",
-        "resumen": "El ciclo de música en vivo regresa en enero con nueve noches en el patio de La Onda, La Paloma: artistas como Hugo Fattoruso y Papina de Palma convierten la costa de Rocha en un punto de encuentro comunitario de la temporada.",
-        "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Tiempo-libre/Patio-Adentro-vuelve-a-La-Paloma-con-nueve-noches-de-musica-en-vivo-uc986421"
-      },
-      {
-        "titulo_corto": "Boliche histórico regresa a La Paloma",
-        "resumen": "Rocha anunció la reapertura de un boliche icónico en La Paloma para fines de diciembre y una agenda de fiestas en la playa con Rocha Music desde el 2 de enero; la nocturnidad veraniega de la costa de Rocha vuelve a tener programación formal.",
-        "medio": "Telenoche",
-        "url": "https://www.telenoche.com.uy/nacionales/rocha-anuncio-el-regreso-un-boliche-historico-la-paloma-y-el-calendario-fiestas-la-playa-n5408931"
+        "titulo_corto": "Ley de energizantes avanza en el Senado",
+        "resumen": "Diputados aprobó y remitió al Senado el proyecto que prohíbe la venta de bebidas energizantes a menores de 18 años e impone restricciones de publicidad. El 81% de adolescentes ya las consumió alguna vez; la señal regulatoria activa el contexto normativo para toda la categoría de bebidas.",
+        "medio": "Teledoce",
+        "url": "https://www.teledoce.com/telemundo/nacionales/es-como-una-bomba-para-el-cerebro-buscan-aprobar-en-el-senado-el-proyecto-de-ley-que-prohibe-la-venta-de-energizantes-a-menores"
       }
     ],
     "AFFORDABILITY": [
       {
-        "titulo_corto": "El asado de Navidad, en riesgo",
-        "resumen": "El paro de FOICA redujo las entregas de carne en las carnicerías previo a Nochebuena y forzó a sustituir con más carne importada; el clásico asado navideño uruguayo queda restringido justo en la ocasión de consumo más importante del año.",
-        "medio": "El País Uruguay",
-        "url": "https://www.elpais.com.uy/negocios/noticias/el-asado-esta-restringido-carniceros-advierten-por-menos-entregas-y-mas-carne-importada-tras-el-paro-del-gremio"
-      },
+        "titulo_corto": "Verano en el Este: alquileres suben 10-12%",
+        "resumen": "Se prevén 3% más de turistas en Maldonado y Rocha, pero los alquileres suben 10-12%; un apartamento de un dormitorio en PDE ronda USD 250 por noche. Mayor afluencia en un destino que se encarece comprime el presupuesto disponible para gastronomía y salidas.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/InfoCasas-preve-3-mas-de-visitantes-en-el-Este-y-alquileres-entre-10-y-12-mas-caros-uc986023"
+      }
+    ],
+    "SOCIALIZATION": [
       {
-        "titulo_corto": "Uruguay 2027: crecimiento modesto y sin despegue",
-        "resumen": "El balance de 2026 describe una 'mediocridad estable': sin crisis pero con bajo crecimiento, inflación más difícil de gestionar y frente fiscal como principal preocupación. El consumo discrecional enfrenta un 2027 sin vientos a favor.",
-        "medio": "El País Uruguay",
-        "url": "https://www.elpais.com.uy/economia-y-mercado/balance-2026-y-perspectivas-2027-la-mediocridad-estable-uruguaya"
+        "titulo_corto": "Tienda Inglesa busca los mejores asadores del Uruguay",
+        "resumen": "Tienda Inglesa lanzó el Desafío Meat House para coronar a los mejores asadores del país, con inscripciones abiertas hasta el 9 de febrero de 2027 y un jurado de expertos gastronómicos. El asado se institucionalizó como ritual social competitivo, generando una plataforma natural de activación para marcas de bebidas.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Tienda-Inglesa-lanzo-el-Desafio-Meat-House-para-encontrar-los-mejores-asados-del-pais-uc986939"
       }
     ],
     "IMAGE": [
       {
-        "titulo_corto": "Corona, la cerveza más buscada en Navidad",
-        "resumen": "En el relevamiento de los productos más buscados por los uruguayos para Navidad 2026, la cerveza lidera las bebidas y Corona aparece entre las marcas más buscadas junto a whisky Jack Daniel's y Johnnie Walker, reforzando su posicionamiento en la ocasión festiva.",
+        "titulo_corto": "Agus Padilla: el asado y la noche como marca Montevideo",
+        "resumen": "La cantante uruguaya defendió Montevideo de críticas por la suciedad, priorizó el asado por sobre el ceviche y reivindicó la vida nocturna como parte de la identidad de la ciudad. La combinación de asado, orgullo local y salidas nocturnas refuerza el territorio emocional donde opera la categoría.",
         "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Navidad-2026-cuales-son-los-regalos-y-productos-mas-buscados-por-los-uruguayos-uc986542"
-      },
-      {
-        "titulo_corto": "Tequila 1800 apuesta por Uruguay",
-        "resumen": "Casa Cuervo presentó 1800 en Montevideo con una masterclass y maridaje que busca instalar el tequila como experiencia premium más allá del shot; la apuesta por consumidores que buscan coctelería de autor y degustación consciente marca una presión competitiva creciente sobre el espacio premium de las bebidas.",
-        "medio": "InfoNegocios",
-        "url": "https://infonegocios.biz/plus/tequila-1800-busca-conquistar-nuevos-paladares-y-apuesta-por-uruguay"
-      }
-    ],
-    "FLAVOR": [
-      {
-        "titulo_corto": "Spritz en lata conquista el verano uruguayo",
-        "resumen": "Vamos Spritzz, lanzado por un emprendedor sudafricano, vendió 25.000 latas en dos meses en Uruguay; la propuesta de un spritz italiano en formato RTD apunta a la misma ocasión refrescante de verano que la cerveza, instalando competencia directa en el canal de lata.",
-        "medio": "InfoNegocios",
-        "url": "https://infonegocios.biz/plus/un-sudafricano-le-pone-burbujas-al-verano-uruguayo-y-ya-vendio-25-000-latas-de-su-version-del-spritz-italiano"
-      },
-      {
-        "titulo_corto": "Vitel toné, el clásico navideño que sigue vigente",
-        "resumen": "Montevideo Portal publica la receta del vitel toné como el plato más identificado con la mesa de Nochebuena uruguaya; el ritual gastronómico navideño (peceto, anchoas, alcaparras) refuerza las ocasiones de consumo de bebidas frías en el hogar durante las fiestas.",
-        "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Tiempo-libre/Vitel-tone-el-origen-del-clasico-de-la-mesa-navidena-y-como-prepararlo-en-casa-uc986454"
+        "url": "https://www.montevideo.com.uy/Pantallazo/-Locura-lo-que-progreso--Agus-Padilla-defendio-a-Montevideo-de-criticas-por-la-suciedad-uc986951"
       }
     ],
     "SPORTS": [
       {
-        "titulo_corto": "Gran Premio José Pedro Ramírez a gatera llena",
-        "resumen": "El Gran Premio José Pedro Ramírez 2026 —la carrera más importante del turf uruguayo— se correrá el 6 de enero con las 16 gateras completas, mostrando el alto interés en la temporada estival de Maroñas y consolidando una ocasión de consumo y socialización de alto alcance.",
-        "medio": "Ovación / El País",
-        "url": "https://www.elpais.com.uy/ovacion/turf/los-nombres-de-los-pre-anotados-del-jose-pedro-ramirez-ya-estan-e-indica-que-se-corre-a-gatera-llena"
+        "titulo_corto": "Noche de las Estrellas de Paysandú reúne figuras del fútbol",
+        "resumen": "El 27 de diciembre, futbolistas profesionales nacidos en Paysandú —incluido Maxi Gómez— jugaron ante la selección local en el Estadio Artigas en un partido benéfico ante miles de hinchas. Los eventos deportivos comunitarios en el interior del país generan ocasiones de encuentro y consumo de alta intensidad.",
+        "medio": "Ovación",
+        "url": "https://www.elpais.com.uy/ovacion/futbol/maxi-gomez-enfrento-a-su-hermano-en-la-noche-de-las-estrellas-de-paysandu-tuvo-a-otras-figuras-sanduceras"
       }
     ],
     "EVENTS": [
       {
-        "titulo_corto": "Open Park: 21 shows en PDE de diciembre a febrero",
-        "resumen": "Open Park extiende la temporada en Punta del Este con 21 eventos entre el 28 de diciembre y el 8 de febrero, incluyendo a Solomun, Jorge Drexler y The Martinez Brothers; es la primera vez que el venue opera en febrero, señalando la extensión del verano festivo en el Este.",
-        "medio": "InfoNegocios",
-        "url": "https://infonegocios.biz/plus/open-park-estira-el-verano-y-apuesta-a-mas-de-eventos-con-figuras-internacionales-en-punta-del-este-de-solomun-a-jorge-drexler"
-      },
-      {
-        "titulo_corto": "Arrancó el verano 2027 en el Este",
-        "resumen": "El País repasa el inicio de la temporada estival en Punta del Este con shows, nuevos restaurantes, fiestas y celebridades; la apertura simultánea de múltiples venues y la llegada de figuras internacionales marcan el comienzo de la ventana de mayor consumo fuera del hogar del año.",
-        "medio": "El País Uruguay",
-        "url": "https://www.elpais.com.uy/vida-actual/verano/comenzo-el-verano-2027-shows-restaurantes-fiestas-celebridades-y-novedades-de-la-temporada-en-el-este"
+        "titulo_corto": "Uma Thurman pasó Navidad en PDE y se queda hasta fin de año",
+        "resumen": "La actriz estadounidense fue vista en José Ignacio y pasará la temporada estival completa en Uruguay. La presencia de figuras internacionales de alto perfil confirma el posicionamiento de PDE como destino premium, donde se concentran las principales ocasiones y activaciones de la categoría.",
+        "medio": "Telenoche",
+        "url": "https://www.telenoche.com.uy/espectaculos/uma-thurman-llego-punta-del-este-pasar-las-fiestas-y-quedarse-fin-ano-n5409125"
       }
     ]
   }
