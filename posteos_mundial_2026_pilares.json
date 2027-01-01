@@ -1,57 +1,69 @@
 {
   "overview": {
     "portales": {
-      "summary": "El período combina señales de la temporada estival en PDE, regulación de bebidas, orgullo identitario montevideano y el asado como ritual social, en un contexto de costos de verano al alza."
+      "summary": "La conversación en portales uruguayos combina el inicio del verano y la vida nocturna costera con señales de bienestar sobre el alcohol, aumentos del costo de vida y la gastronomía local como telón cultural de la temporada."
     }
   },
   "pilares": {
+    "EVENTS": [
+      {
+        "titulo_corto": "Cervezas artesanales en el inicio del verano en el Este",
+        "resumen": "La agenda de enero en Punta del Este incluye una feria de productores locales con cervezas artesanales, junto con festivales y shows que consolidan las salidas como ocasión clave de la temporada veranera.",
+        "medio": "El País",
+        "url": "https://www.elpais.com.uy/vida-actual/verano/asi-arranca-enero-en-punta-del-este-de-cruzando-el-charco-en-punta-ballena-al-desembarco-del-festival-bum-bum"
+      },
+      {
+        "titulo_corto": "La Paloma recupera su boliche bailable este verano",
+        "resumen": "La Paloma vuelve a tener un boliche bailable con Chacho Ramos, La Nueva Escuela y Turf como figuras, reforzando la vida nocturna costera como ocasión central de consumo en la temporada.",
+        "medio": "Teledoce",
+        "url": "https://www.teledoce.com/telemundo/nacionales/con-shows-en-vivo-y-artistas-como-chacho-ramos-y-la-nueva-escuela-la-paloma-vuelve-a-tener-un-boliche-bailable-este-verano"
+      }
+    ],
+    "SOCIALIZING": [
+      {
+        "titulo_corto": "Brindis con sidra y tambores en el Mercado del Puerto",
+        "resumen": "La fiesta de fin de año en el Mercado del Puerto reunió a miles con música, tambores y brindis con sidra, mostrando el peso de los espacios gastronómicos emblemáticos como eje de socialización en Uruguay.",
+        "medio": "El País",
+        "url": "https://www.elpais.com.uy/informacion/sociedad/con-agua-sidra-y-tambores-asi-se-vivio-la-tradicional-fiesta-de-fin-de-ano-en-el-mercado-del-puerto"
+      },
+      {
+        "titulo_corto": "Guía de shows y salidas para enero",
+        "resumen": "La agenda de entretenimiento de enero incluye conciertos de Jorge Drexler y Las Pelotas en el Este, confirmando las salidas y los planes sociales al aire libre como driver del verano uruguayo.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/De-la-playa-a-la-platea-Jorge-Drexler-Las-Pelotas-y-mas-para-disfrutar-en-enero-uc986322"
+      }
+    ],
     "WELLNESS": [
       {
-        "titulo_corto": "Ley de energizantes avanza en el Senado",
-        "resumen": "Diputados aprobó y remitió al Senado el proyecto que prohíbe la venta de bebidas energizantes a menores de 18 años e impone restricciones de publicidad. El 81% de adolescentes ya las consumió alguna vez; la señal regulatoria activa el contexto normativo para toda la categoría de bebidas.",
-        "medio": "Teledoce",
-        "url": "https://www.teledoce.com/telemundo/nacionales/es-como-una-bomba-para-el-cerebro-buscan-aprobar-en-el-senado-el-proyecto-de-ley-que-prohibe-la-venta-de-energizantes-a-menores"
+        "titulo_corto": "Las grosellas negras no neutralizan el alcohol",
+        "resumen": "La ciencia desmiente que las grosellas negras compensen el consumo de alcohol: los especialistas insisten en que la única forma de cuidar el hígado es reducir o evitar el alcohol, sin sustitutos.",
+        "medio": "El País",
+        "url": "https://www.elpais.com.uy/bienestar/vida-sana/grosellas-negras-que-dice-la-ciencia-sobre-su-efecto-en-el-higado-y-por-que-no-neutralizan-el-alcohol"
+      },
+      {
+        "titulo_corto": "Détox de enero: evitar el alcohol para limpiar el cerebro",
+        "resumen": "El détox cerebral de inicio de año no pasa por dietas sino por hábitos concretos como evitar el alcohol y las comidas pesadas, marcando una señal de moderación post-fiestas en los uruguayos.",
+        "medio": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Modo-saludable/Como-se-limpia-el-cerebro-y-que-habitos-ayudan-para-hacer-un-detox-de-comienzo-de-ano-uc987249"
       }
     ],
     "AFFORDABILITY": [
       {
-        "titulo_corto": "Verano en el Este: alquileres suben 10-12%",
-        "resumen": "Se prevén 3% más de turistas en Maldonado y Rocha, pero los alquileres suben 10-12%; un apartamento de un dormitorio en PDE ronda USD 250 por noche. Mayor afluencia en un destino que se encarece comprime el presupuesto disponible para gastronomía y salidas.",
+        "titulo_corto": "Tarifas públicas suben en 2027",
+        "resumen": "UTE, OSE, Antel y combustibles aumentan en 2027 con incrementos de 4,2% a 4,8%, sumando presión al costo de vida y al presupuesto disponible para consumo discrecional como la cerveza.",
+        "medio": "El País",
+        "url": "https://www.elpais.com.uy/negocios/noticias/aumentos-de-tarifas-en-2027-cuanto-subiran-los-servicios-de-ute-ose-antel-y-los-combustibles"
+      }
+    ],
+    "TASTE": [
+      {
+        "titulo_corto": "Buñuelos de algas, clásico del verano uruguayo",
+        "resumen": "Los buñuelos de algas de la costa de Maldonado y Rocha resurgen como clásico culinario veraniego: una picada informal de playa que dialoga directamente con la ocasión de cerveza al aire libre.",
         "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/InfoCasas-preve-3-mas-de-visitantes-en-el-Este-y-alquileres-entre-10-y-12-mas-caros-uc986023"
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Bunuelos-de-algas-como-preparar-uno-de-los-clasicos-del-verano-uruguayo-uc987327"
       }
     ],
-    "SOCIALIZATION": [
-      {
-        "titulo_corto": "Tienda Inglesa busca los mejores asadores del Uruguay",
-        "resumen": "Tienda Inglesa lanzó el Desafío Meat House para coronar a los mejores asadores del país, con inscripciones abiertas hasta el 9 de febrero de 2027 y un jurado de expertos gastronómicos. El asado se institucionalizó como ritual social competitivo, generando una plataforma natural de activación para marcas de bebidas.",
-        "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Tienda-Inglesa-lanzo-el-Desafio-Meat-House-para-encontrar-los-mejores-asados-del-pais-uc986939"
-      }
-    ],
-    "IMAGE": [
-      {
-        "titulo_corto": "Agus Padilla: el asado y la noche como marca Montevideo",
-        "resumen": "La cantante uruguaya defendió Montevideo de críticas por la suciedad, priorizó el asado por sobre el ceviche y reivindicó la vida nocturna como parte de la identidad de la ciudad. La combinación de asado, orgullo local y salidas nocturnas refuerza el territorio emocional donde opera la categoría.",
-        "medio": "Montevideo Portal",
-        "url": "https://www.montevideo.com.uy/Pantallazo/-Locura-lo-que-progreso--Agus-Padilla-defendio-a-Montevideo-de-criticas-por-la-suciedad-uc986951"
-      }
-    ],
-    "SPORTS": [
-      {
-        "titulo_corto": "Noche de las Estrellas de Paysandú reúne figuras del fútbol",
-        "resumen": "El 27 de diciembre, futbolistas profesionales nacidos en Paysandú —incluido Maxi Gómez— jugaron ante la selección local en el Estadio Artigas en un partido benéfico ante miles de hinchas. Los eventos deportivos comunitarios en el interior del país generan ocasiones de encuentro y consumo de alta intensidad.",
-        "medio": "Ovación",
-        "url": "https://www.elpais.com.uy/ovacion/futbol/maxi-gomez-enfrento-a-su-hermano-en-la-noche-de-las-estrellas-de-paysandu-tuvo-a-otras-figuras-sanduceras"
-      }
-    ],
-    "EVENTS": [
-      {
-        "titulo_corto": "Uma Thurman pasó Navidad en PDE y se queda hasta fin de año",
-        "resumen": "La actriz estadounidense fue vista en José Ignacio y pasará la temporada estival completa en Uruguay. La presencia de figuras internacionales de alto perfil confirma el posicionamiento de PDE como destino premium, donde se concentran las principales ocasiones y activaciones de la categoría.",
-        "medio": "Telenoche",
-        "url": "https://www.telenoche.com.uy/espectaculos/uma-thurman-llego-punta-del-este-pasar-las-fiestas-y-quedarse-fin-ano-n5409125"
-      }
-    ]
+    "SPORTS": [],
+    "IMAGE": []
   }
 }
