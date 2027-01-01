@@ -3,110 +3,84 @@
   "methodology_version": "sauron_insights_v3_weekly",
   "period": {
     "period_id": "2026-W53",
-    "from_date": "2026-12-22",
-    "to_date": "2026-12-28",
+    "from_date": "2026-12-31",
+    "to_date": "2027-01-01",
     "days": 7
   },
   "trend_status": {
     "emerging": [
       {
-        "topic_id": "precios_bebidas_pde_temporada",
-        "title": "Birra a $41k en Fragment PDE: precios que se viralizan",
-        "summary": "En Fragment (José Ignacio), la cerveza a $41.375 generó conversación viral en X. Los precios de fiestas electrónicas en PDE ponen a prueba el umbral del consumidor y la percepción de valor de la categoría.",
-        "current_value": 0,
-        "historical_value": null,
-        "source_support": [
-          "x"
-        ]
-      },
-      {
-        "topic_id": "cervezas_artesanales_navidad_uy",
-        "title": "Artesanales locales para el brindis de Navidad",
-        "summary": "Patricia y Zillertal lideran las recomendaciones de cervezas uruguayas para el brindis navideño; compiten como opción premium con identidad local frente a vinos y tragos en las mesas festivas.",
-        "current_value": 0,
-        "historical_value": null,
-        "source_support": [
-          "x"
-        ]
-      }
-    ],
-    "persistent": [
-      {
-        "topic_id": "agenda_festiva_diciembre",
-        "title": "Las fiestas de diciembre sostienen la ocasión",
-        "summary": "Por cuarto período consecutivo las fiestas de diciembre sostienen la ocasión: Noche de las Estrellas en Paysandú, PDE y fin de año. La categoría tiene ventana concreta de activación en el último tramo del año.",
-        "current_value": 5,
-        "historical_value": 5,
-        "source_support": [
-          "x",
-          "news"
-        ]
-      },
-      {
-        "topic_id": "temporada_estival_uy_activada",
-        "title": "Temporada confirmada: PDE más cara y más visitada",
-        "summary": "La temporada confirma más turistas (+3%) y alquileres 10-12% más caros en el Este. PDE atrae figuras internacionales y concentra las principales ocasiones de consumo de la categoría en verano.",
+        "topic_id": "temporada_estival_cerveza_artesanal",
+        "title": "Verano activa la cerveza artesanal en el Este",
+        "summary": "La feria de productores locales en Punta del Este con cervezas artesanales y la reapertura del boliche de La Paloma confirman que la temporada costera deviene mega-ocasión para el segmento artesanal uruguayo.",
         "current_value": 2,
-        "historical_value": 4,
+        "historical_value": null,
         "source_support": [
           "news"
         ]
       },
       {
-        "topic_id": "asado_navidad_tension_foica",
-        "title": "El asado como ritual social se reinventa en verano",
-        "summary": "Tienda Inglesa lanzó el Desafío Meat House y Agus Padilla celebró el asado como eje identitario de Montevideo. El ritual del asado supera la tensión navideña y se consolida como espacio cervecero persistente.",
+        "topic_id": "moderacion_alcohol_inicio_ano",
+        "title": "Moderación de enero: détox y mitos del alcohol",
+        "summary": "Artículos sobre détox cerebral (evitar alcohol), la desmitificación de grosellas como neutralizantes y señales en X sobre jóvenes que beben menos confirman un ciclo de moderación activa al inicio del año.",
+        "current_value": 2,
+        "historical_value": null,
+        "source_support": [
+          "news",
+          "x"
+        ]
+      },
+      {
+        "topic_id": "cautela_economica_bajo_crecimiento",
+        "title": "Tarifas 2027 y presión sobre el bolsillo",
+        "summary": "Los aumentos de UTE, OSE, Antel y combustibles de 4,2% a 4,8% presionan el ingreso disponible al inicio de la temporada alta, condicionando el gasto discrecional en salidas y bebidas.",
         "current_value": 1,
-        "historical_value": 2,
+        "historical_value": null,
         "source_support": [
           "news"
         ]
       }
     ],
-    "declining": [
-      {
-        "topic_id": "copa_libertadores_mega_ocasion",
-        "title": "Copa Libertadores: la mega-ocasión que se fue",
-        "summary": "La Copa Libertadores generó alta intensidad de noticias en W48 pero desapareció del radar. Con la temporada de fútbol terminada, no hay evento deportivo equivalente en el horizonte inmediato.",
-        "current_value": 0,
-        "historical_value": 4,
-        "source_support": [
-          "news"
-        ]
-      }
-    ]
+    "persistent": [],
+    "declining": []
   },
   "market_radar": {
     "brand": [
       {
-        "entity": "Pilsen",
-        "headline": "Primera marca en rankings latinoamericanos",
-        "summary": "Pilsen figura como primera opción local en rankings latinoamericanos de cerveza. Su liderazgo doméstico contrasta con la menor tracción de marcas internacionales que dominan otros mercados regionales.",
-        "asset_key": null
-      },
-      {
-        "entity": "Stella Artois",
-        "headline": "Consumo ocasional en verano, presente en PDE",
-        "summary": "Usuarios uruguayos la mencionan como excepción veraniega; también figura en cartas de fiestas de PDE. La temporada estival puede convertirse en vector de posicionamiento premium para la marca.",
+        "entity": "Michelob Ultra",
+        "headline": "0.0 entre ironía y oportunidad de moderación",
+        "summary": "En X, Michelob Ultra 0.0 es burlada por asociarse a conductas excesivas, mostrando brecha entre posicionamiento wellness y percepción uruguaya: oportunidad auténtica en el ciclo de moderación de enero.",
         "asset_key": null
       }
     ],
     "category": [
       {
-        "entity": "Cervezas artesanales",
-        "headline": "Opciones premium con identidad local para las fiestas",
-        "summary": "Patricia y Zillertal lideran las recomendaciones artesanales para el brindis festivo. El segmento gana protagonismo como alternativa premium identitaria, abriendo espacio para marcas con relato de origen local.",
+        "entity": "Cerveza artesanal",
+        "headline": "Conquista las ferias y ocasiones turísticas",
+        "summary": "La presencia de cervezas artesanales en la feria de productores de Punta del Este confirma que el segmento gana terreno en las grandes ocasiones de temporada y en el turismo premium veranero uruguayo.",
+        "asset_key": null
+      },
+      {
+        "entity": "Cerveza sin alcohol",
+        "headline": "Señal de industria alineada con moderación",
+        "summary": "Señales en X predicen que la industria apuesta a lagers ultralivianas y cero alcohol, en línea con el ciclo de moderación de enero: el territorio abre para marcas que naveguen autenticidad y funcionalidad.",
         "asset_key": null
       }
     ],
     "competition": [
       {
-        "entity": "Vinos y tragos premium",
-        "headline": "Fernet, gin y vinos dominan las cartas festivas",
-        "summary": "Fernet, gin tonic, vodka premium y vinos compiten en fiestas y eventos navideños. La categoría disputa el brindis festivo contra opciones con mayor percepción de sofisticación o identidad nacional.",
+        "entity": "Sidra",
+        "headline": "Se adueñó del brindis del Mercado del Puerto",
+        "summary": "La sidra fue la bebida central de la fiesta de NYE en el Mercado del Puerto, disputando el brindis en uno de los espacios gastronómicos más emblemáticos del país y dejando a la cerveza fuera del momento.",
+        "asset_key": null
+      },
+      {
+        "entity": "Vino",
+        "headline": "Complemento cultural en el brindis uruguayo",
+        "summary": "En X, usuarios combinaron cerveza fría y vino barato en el brindis de NYE: el vino opera como complemento más que sustituto, pero su presencia refuerza la competencia por el ritual festivo anual.",
         "asset_key": null
       }
     ],
-    "takeaway": "La temporada concentra las mejores ocasiones, pero los precios en PDE ponen a prueba la categoría. Asado y artesanales locales son el territorio más sólido para activar."
+    "takeaway": "El verano activa mega-ocasiones costeras mientras emerge moderación post-fiestas: el territorio sin alcohol crece junto a las activaciones estivales en el Este."
   }
 }
